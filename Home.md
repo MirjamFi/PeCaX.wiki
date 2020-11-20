@@ -1,15 +1,15 @@
-# General</p>
+# General
 
 Personalized Cancer and Network Explorer (PeCax) is a tool for identifying patient specific cancer mechanisms by providing a complete mutational profile from variants to networks. It employs <a href="#ClinVAP">ClinVAP</a> to perform clinical variant annotation which focuses on processing, filtering and prioritization of the variants to find the disrupted genes that are involved in carcinogenesis and to identify actionable variants from the mutational landscape of a patient. In addition it creates networks showing the connections between the driver genes and the genes in their neighbourhood and automatically performs pathway enrichment analysis using pathway resources (<a href="#SBML4j">SBML4j</a>). Its interactive visualisation (<a href="#BioGraphVisart">BioGraphVisart</a>) supports easy network exploration and patient similarity (node overlap) and a merged network graph of two patient-specific networks can be calculated.
 
 <hr>
 # Input
 There are multiple options for input to use PeCaX.
-## VCF</p>
+## VCF
 A mandatory Variant Call Format (VCF) file containing somatic variant (SNV) will be analyzed and annotated with ClinVAP. 
 The results will be structured in a report (.json-format) and displayed in interactive tables (ClinVAP Report) once the pipeline is finished.
 An example file can be found from here (link).
-## CNV</p>
+## CNV
 In addition to the SNV information, CNV information can be annalyzed and annotated. They can be given in an optional .tsv-file. An example file can be found from here (link)
 ## Assembly
 The human genome assembly version that was used in the original NGS pipeline while calling the variants needs to be given. The default value is GRCh37.
@@ -22,9 +22,9 @@ This is an optional field only necessary if diagnosis is provided. The default v
 * sort, filter, prioritize: Option to get sorted results for evidence level A, B and C, filtered results for evdence level D and E.
 ## JSON
 The report of a analyzed vcf-file can be downloaded as a json-file. This file can be loaded again and the contained tables are displayed.
-## Job ID</p>
+## Job ID
 For each .vcf-file analyzed with PeCaX a job id is assigned and the results are stored in a database. The results can be accessed by this job id afterwards.
-# ClinVAP</p>
+# ClinVAP
 Clinical Variant Annotation Pipeline (ClinVAP) generates concise case reports from long list of somatic mutations by first annotating them functionally and clinically, then by prioritizing and filtering them based on their variant effect together with clinical actionability ([https://doi.org/10.1093/bioinformatics/btz924](https://doi.org/10.1093/bioinformatics/btz924)). For more information visit the [ClinVAP documentation](href="https://github.com/sbilge/nf-core-clinvap).
 
 With functional annotation it achieves to predict the effect of mutations on protein level and prioritize the variants based on their effect or importance. For this we use Ensemble Variant Effect Predictor.
@@ -45,7 +45,7 @@ After completing variant and clinical annotation, the ClinVAP Report is shown in
   </p>
 
 <hr>
-# ClinVap Report</p>
+# ClinVap Report
 The results of the annotation and analysis with ClinVAP are represented in interactive tables (see table below). If information from external sources is available for a gene in the table, the related web links are listed next to the gene name in a dropdown menu with the icon <b-icon icon="link"></b-icon>. Next to each table, the related gene network is displayed, if applicable. Each table can be downloaded aas a .pdf-file. These contain information about:<br>
 
 **Somatic Mutations in Known Driver Genes**
