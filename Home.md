@@ -1,18 +1,5 @@
 
 <div>
-
-<style type="text/css">
- .tab { margin-left: 20px; }
- .tab2 { margin-left: 40px; }
- .tab3 { margin-left: 60px; }
-</style>
-    <div class="page-content">
-      <div class="wrapper">
-        <div class="post">
-<div class="entry-content">
-  <article class="post-content">
-
-
 <p style="width: 25%;margin-top:40px; float: left">
   <a href="#GeneralDoc" style="color:black; font-weight: 600; font-size: 18px;">General</a><br>
   <a href="#Input" class="tab"style="color:black; font-weight: 600; font-size: 18px;">Input</a><br>
