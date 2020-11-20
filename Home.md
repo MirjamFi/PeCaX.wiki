@@ -2,7 +2,6 @@
 
 Personalized Cancer and Network Explorer (PeCax) is a tool for identifying patient specific cancer mechanisms by providing a complete mutational profile from variants to networks. It employs <a href="#ClinVAP">ClinVAP</a> to perform clinical variant annotation which focuses on processing, filtering and prioritization of the variants to find the disrupted genes that are involved in carcinogenesis and to identify actionable variants from the mutational landscape of a patient. In addition it creates networks showing the connections between the driver genes and the genes in their neighbourhood and automatically performs pathway enrichment analysis using pathway resources (<a href="#SBML4j">SBML4j</a>). Its interactive visualisation (<a href="#BioGraphVisart">BioGraphVisart</a>) supports easy network exploration and patient similarity (node overlap) and a merged network graph of two patient-specific networks can be calculated.
 
-<hr>
 # Input
 There are multiple options for input to use PeCaX.
 ## VCF
@@ -42,9 +41,8 @@ It also enables users to filter results more providing the diagnosis information
 Evidence level is also calculated for the results to show the significance of the associations between reported targets and drugs and their observed effect.
 
 After completing variant and clinical annotation, the ClinVAP Report is shown in the GUI and it can be downloaded as JSON or PDF formats.
-  </p>
 
-<hr>
+
 # ClinVap Report
 The results of the annotation and analysis with ClinVAP are represented in interactive tables (see table below). If information from external sources is available for a gene in the table, the related web links are listed next to the gene name in a dropdown menu with the icon <b-icon icon="link"></b-icon>. Next to each table, the related gene network is displayed, if applicable. Each table can be downloaded aas a .pdf-file. These contain information about:<br>
 
@@ -57,18 +55,15 @@ List of cancer driver genes along with the mutations observed in the patient. Co
 List of drugs with the evidence of targeting the observed variant of the mutated gene, and the documented drug response for the given mutational profile. Evidence level letter represents: A = validated association, B = clinical evidence, C = case study, D = preclinical evidence, E = inferential association. Evidence level number represents the matching type between the observed variant and the database result: 1 = same variant, 2 = different variant, same consequence, 3 = different variant, different consequence, same gene. The information is obtained from CIViC, CGI and DrugBank.
 
 **Somatic Mutations in Pharmaceutical Target proteins**     
-     
 * **Pharmacogenomics Summary of Drugs Targeting Affected Genes**            
-
 Therapies that have evidence of targeting the affected gene. Evidence level letter represents: A = validated association, B = clinical evidence, C = case study, D = preclinical evidence, E = inferential association. Evidence level number represents the matching type between the observed variant and the database result: 1 = same variant, 2 = different variant, same consequence, 3 = different variant, different consequence, same gene. The information is obtained from CIViC, CGI and DrugBank.
 
 * **Summary of Cancer Drugs Targeting Affected Genes**
-
 List of cancer drugs targeting the mutated gene. Information is obtained from DrugBank, Therapeutic Target Database, IUPHAR, and Santos et al.
 
-**Adverse Effects**
- 
- List of drugs with known adverse effects on observed variant and distrupted genes.
+**Adverse Effects** 
+
+List of drugs with known adverse effects on observed variant and distrupted genes.
 
 **References**
 
@@ -83,12 +78,12 @@ If you use ClinVAP in your work, please cite the following article:
 
 Sürün, B., Schärfe, C.P., Divine, M.R., Heinrich, J., Toussaint, N.C., Zimmermann, L., Beha, J. and Kohlbacher, O., 2020. ClinVAP: a reporting strategy from variants to therapeutic options. Bioinformatics, 36(7), pp.2316-2317.
 
-<hr>
+
 # SBML4j
 
 SBML4j is a service for persisting SBML models in a Neo4j graph database, create network mappings on these models and interactively annotate and explore those networks. Communication with the service is JSON based and networks are provided in the GraphML format. Find out more at [GitHub](https://github.com/KohlbacherLab/sbml4j).
 
-<hr>
+
 # BioGraphVisart
 BioGraphVisart is a web-based tool to interactively visualize networks, especially with biological background. 
   It receives the network from SBML4j as a GraphML-file and displays it.
