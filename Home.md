@@ -81,7 +81,31 @@ Sürün, B., Schärfe, C.P., Divine, M.R., Heinrich, J., Toussaint, N.C., Zimmer
 
 # SBML4j
 
-SBML4j is a service for persisting SBML models in a Neo4j graph database, create network mappings on these models and interactively annotate and explore those networks. Communication with the service is JSON based and networks are provided in the GraphML format. Find out more at [GitHub](https://github.com/KohlbacherLab/sbml4j).
+SBML4j is a service for persisting Biological models and pathways in SBML format in a graph database.
+The models will be integrated into one unified knowledge graph from which network mappings are created.
+There are four types of netowrk mappings available depending on the given models,
+regulatory, signalling, protein-protein - interaction and metabolic mappings.
+Those mappings can then be explored, annotated and searched in.
+A user can run graph algorithms on the mappings and retrieve the created subgraphs in the graphML format.
+SBML4j is written in Java as a Spring Boot Application and the data is stored in a neo4j graph database instance.
+
+A REST interface is provided to interact with the pathways as well as with the network mappings.
+Communication with the REST API is JSON based and networks are provided in the graphML format.
+The full documentation of the API can be found at [Swaggerhub](https://app.swaggerhub.com/apis-docs/tiede/sbml4j/1.1.4).
+A client can annotate a mapping with arbitrary data on nodes and relationships.
+SBML4j also offers methods to filter a network by type of node or relationship and individual entities.
+For one or multiple named nodes (i.e. genes) a network context can be calculated which is stored as a separate network.
+This enables a user to get a represantion of the network surroundings of a gene of interest or get the up- and/or downstream genes in the given models across standard pathway boundaries.
+With multiple supplied nodes the same query will calculate a minimal network containing all the given genes, provided they have a known network context.
+
+
+The SBML4j database used in PeCaX is built from 40 cancer-related pathways from the KEGG pathway database.
+The pathways are integrated with each other and a models-spanning network mapping is created which is used as the basis for the presented networks.
+The networks are enriched with drug-target information from [Drugbank](https://go.drugbank.com/).
+This drug-target information is initially assembled using MyDrug (developed at the University of Tübingen, to be published) and added to the SBML4j mappings.
+Get in touch with us if you want to know more about MyDrug.
+
+Find out more about SBML4j on [GitHub] (http://github.com/kohlbacherlab/sbml4j) or get started with the pre-built docker image (docker pull thortiede/sbml4j:latest).
 
 
 # BioGraphVisart
@@ -103,5 +127,12 @@ BioGraphVisart is a web-based tool to interactively visualize networks, especial
   The network can be downloaded in the file formats PDF, PNG and SVG.<br><br>
   BioGraphVisart can also be used as standalone application via [https://localhost:3000](https://localhost:3000).
   For more details have a look at the [BioGraphVisart Documentation](https://kohlbacherlab.github.io/BioGraphVisart/documentation).
+
+# Download Results
+The ClinVAP report displayed in the tables can be downloaded in the formats JSON (can be used as input again) and PDF. Each table can be downloaded individually in the format PDF.
+
+Each single network displayed can be downloaded in the formats PDF, PNG and SVG from the BioGraphVisart interface. Additionally, the generated networks can be downloaded all together in the fromat GraphML. A .graphml-file can be used as input for BioGraphVisart as standalone application (localhost:3000). 
+
+
 
 **Disclaimer** The report created by ClinVAP is intended as a hypothesis generating framework and thus for research use only, and not for diagnostic or clinical purposes. Information provided in the report does not replace a physician's medical judgment and usage is entirely at your own risk. The providers of this resource shall in no event be liable for any direct, indirect, incidental, consequential, or exemplary damages.
