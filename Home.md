@@ -67,7 +67,7 @@ List of drugs with known adverse effects on observed variant and distrupted gene
 
 **References**
 
-The publications of the reference IDs given in the tables.<
+The publications of the reference IDs given in the tables.
 
 **Appendix**
 
