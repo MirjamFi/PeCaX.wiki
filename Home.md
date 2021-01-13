@@ -95,7 +95,7 @@ The full documentation of the API can be found at [Swaggerhub](https://app.swagg
 A client can annotate a mapping with arbitrary data on nodes and relationships.
 SBML4j also offers methods to filter a network by type of node or relationship and individual entities.
 For one or multiple named nodes (i.e. genes) a network context can be calculated which is stored as a separate network.
-This enables a user to get a represantion of the network surroundings of a gene of interest or get the up- and/or downstream genes in the given models across standard pathway boundaries.
+This enables a user to get a representation of the network surroundings of a gene of interest or get the up- and/or downstream genes in the given models across standard pathway boundaries.
 With multiple supplied nodes the same query will calculate a minimal network containing all the given genes, provided they have a known network context.
 
 
