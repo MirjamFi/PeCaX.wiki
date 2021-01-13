@@ -81,10 +81,10 @@ Sürün, B., Schärfe, C.P., Divine, M.R., Heinrich, J., Toussaint, N.C., Zimmer
 
 # SBML4j
 
-SBML4j is a service for persisting Biological models and pathways in SBML format in a graph database.
+SBML4j is a service for persisting biological models and pathways in SBML format in a graph database.
 The models will be integrated into one unified knowledge graph from which network mappings are created.
-There are four types of netowrk mappings available depending on the given models,
-regulatory, signalling, protein-protein - interaction and metabolic mappings.
+There are four types of network mappings available depending on the given models,
+regulatory, signalling, protein-protein-interaction and metabolic mappings.
 Those mappings can then be explored, annotated and searched in.
 A user can run graph algorithms on the mappings and retrieve the created subgraphs in the graphML format.
 SBML4j is written in Java as a Spring Boot Application and the data is stored in a neo4j graph database instance.
